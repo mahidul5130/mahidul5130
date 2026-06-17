@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer | Laravel, Vue.js, REST APIs**
 
-I build production Laravel and Vue.js systems for banking, payment, hospitality, and operational workflows. I am based in Dhaka, Bangladesh and open to remote roles worldwide, hybrid roles, and local/on-site opportunities.
+I build production Laravel and Vue.js systems for banking, payment, travel, hospitality, and operational workflows. I am based in Dhaka, Bangladesh and open to remote roles worldwide, hybrid roles, local/on-site opportunities in Bangladesh, and international on-site roles where visa sponsorship or work authorization support is available.
 
 - Email: [mahidul5130@gmail.com](mailto:mahidul5130@gmail.com)
 - LinkedIn: [linkedin.com/in/md-mahidul-haque](https://www.linkedin.com/in/md-mahidul-haque)
@@ -13,9 +13,9 @@ I build production Laravel and Vue.js systems for banking, payment, hospitality,
 ## What I Bring
 
 - 3.5+ years of professional experience building Laravel applications, REST APIs, admin panels, queues, schedulers, and third-party integrations.
-- Production experience in remittance, mobile financial services, QR payments, hotel booking/marketing websites, visitor analytics, and business workflow automation.
+- Production experience in remittance, mobile financial services, QR payments, air ticket APIs, hotel booking/marketing websites, visitor analytics, and business workflow automation.
 - Comfortable working across backend and frontend: Laravel, PHP, MySQL, Redis, Vue.js, Blade, Filament, Docker, Firebase, MQTT, and API documentation.
-- Remote-friendly habits: clear written updates, Git-based collaboration, reproducible setup notes, API contracts, Postman testing, and async handoff.
+- Team-friendly habits: clear written updates, Git-based collaboration, reproducible setup notes, API contracts, Postman testing, and async handoff.
 - Strong ownership mindset: I can take a feature from requirements and architecture through implementation, testing, deployment support, and maintenance.
 
 ## Core Skills
@@ -26,7 +26,7 @@ I build production Laravel and Vue.js systems for banking, payment, hospitality,
 
 **Data and infrastructure:** MySQL, query optimization, indexing, Redis, Docker, Git, GitHub, Composer, npm, Postman
 
-**Integrations:** XML/SOAP banking APIs, FPX payment gateway, QR payments, Firebase Cloud Messaging, MQTT, OAuth, PDF generation, email/SMS workflows
+**Integrations:** XML/SOAP banking APIs, FPX payment gateway, QR payments, TNG mini program context, SkyHome/Octatrip flight APIs, Firebase Cloud Messaging, MQTT, OAuth, PDF generation, email/SMS workflows
 
 **Testing and delivery:** PHPUnit, API testing, logging, debugging, production issue triage, documentation, release support
 
@@ -66,6 +66,18 @@ Live app: [Google Play](https://play.google.com/store/apps/details?id=com.agrani
 - Developed multilingual Vue.js interfaces from static UI designs and connected them to production APIs.
 - Built Android APK delivery using Capacitor.
 - Improved maintainability with service classes, repository pattern, validation layers, logging, and API documentation.
+
+### TNG Malaysia Air Ticket Mini Program API
+
+**Laravel REST API, MySQL, Redis, SkyHome/Octatrip APIs, TNG mini program context, payment/ticketing flows**
+
+Project under: Systems Solutions & Development Technologies (SSD-TECH) / Dotlines | April 2026 - Present
+
+App context: Touch 'n Go eWallet - https://play.google.com/store/apps/details?id=my.com.tngdigital.ewallet
+
+- Developed Laravel air ticket APIs for flight search, fare validation, booking, passenger data, payment handoff, and ticket issue workflows.
+- Integrated SkyHome/Octatrip flight provider APIs with service classes, provider abstraction, DTO-style response normalization, request validation, and safe logging.
+- Verified backend contracts against the TNG Malaysia mini-program flow to support request/response compatibility, payment status handling, and ticket delivery behavior.
 
 ### Laopay Mobile Financial Service Application
 
@@ -125,6 +137,6 @@ Motijheel Ideal School and College | GPA: 5.00 / 5.00 | 2016
 
 ## Notes for Recruiters
 
-- I am actively looking for remote Laravel, backend, full-stack, API, and fintech/payment engineering roles.
+- I am actively looking for Laravel, backend, full-stack, API, fintech/payment, and travel API engineering roles across remote, hybrid, local/on-site Bangladesh, and visa-supported international opportunities.
 - Most production code is private because it belongs to employers or clients, but I can explain architecture, database design, API workflows, and tradeoffs in interviews.
-- I am comfortable with async communication across time zones and can overlap with Asia, Europe, and selected US hours from UTC+6.
+- I am comfortable with async communication across time zones, office collaboration in Bangladesh, and international relocation when visa/work authorization support is available.
