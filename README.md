@@ -12,7 +12,7 @@ I build production Laravel and Vue.js systems for banking, payment, travel, hosp
 
 ## What I Bring
 
-- 3.5+ years of professional experience building Laravel applications, REST APIs, admin panels, queues, schedulers, and third-party integrations.
+- 5 years of professional experience, including building Laravel applications, REST APIs, admin panels, queues, schedulers, and third-party integrations.
 - Production experience in remittance, mobile financial services, QR payments, air ticket APIs, hotel booking/marketing websites, visitor analytics, and business workflow automation.
 - Comfortable working across backend and frontend: Laravel, PHP, MySQL, Redis, Vue.js, Blade, Filament, Docker, Firebase, MQTT, and API documentation.
 - Team-friendly habits: clear written updates, Git-based collaboration, reproducible setup notes, API contracts, Postman testing, and async handoff.
