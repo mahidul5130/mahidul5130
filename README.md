@@ -32,10 +32,18 @@ I build production Laravel and Vue.js systems for banking, payment, travel, hosp
 
 ## Professional Experience
 
+### Software Engineer
+
+**ACI PLC**
+
+August 2026 - Present | Dhaka, Bangladesh
+
+- Developing and maintaining enterprise applications using Laravel, Vue.js, and REST APIs.
+
 ### Software Engineer (Laravel)
 
 **Systems Solutions & Development Technologies (SSD-TECH) / Dotlines**
-June 2023 - Present | Dhaka, Bangladesh
+June 2023 - August 2026 | Dhaka, Bangladesh
 
 - Developed and maintained 5+ production Laravel/Vue applications covering backend logic, API design, queues, schedulers, admin operations, and third-party integrations.
 - Enhanced 5+ existing systems through bug fixing, performance tuning, secure workflow improvements, and new module delivery.
